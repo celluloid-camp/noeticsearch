@@ -51,6 +51,9 @@ export const metadata: Metadata = {
     ],
     apple: "/apple-icon.png",
   },
+  verification: {
+    google: "DEyrIB9XsDww7qtsblhxqgtL4xZvo0PUdlT7LfK1lU8",
+  },
 };
 
 export default async function RootLayout({
