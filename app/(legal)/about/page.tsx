@@ -20,7 +20,7 @@ export default async function AboutPage() {
               <Link
                 className="underline"
                 href="https://www.univ-paris8.fr/eur-artec"
-                rel="noreferrer"
+                rel="noopener"
                 target="_blank"
               >
                 {chunks}
@@ -30,7 +30,7 @@ export default async function AboutPage() {
               <Link
                 className="underline"
                 href="https://oscars-project.eu/projects/oasis-open-audiovisual-science-innovation-scheme"
-                rel="noreferrer"
+                rel="noopener"
                 target="_blank"
               >
                 {chunks}
@@ -41,11 +41,11 @@ export default async function AboutPage() {
         <br />
         <p>
           {t.rich("paragraph2", {
-            context212: (chunks) => (
+            quiztr: (chunks) => (
               <Link
                 className="underline"
-                href="https://context212.com"
-                rel="noreferrer"
+                href="https://quiztr.com"
+                rel="noopener"
                 target="_blank"
               >
                 {chunks}
@@ -55,7 +55,7 @@ export default async function AboutPage() {
               <Link
                 className="underline"
                 href="https://github.com/celluloid-edu/"
-                rel="noreferrer"
+                rel="noopener"
                 target="_blank"
               >
                 {chunks}
