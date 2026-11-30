@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.9](https://github.com/celluloid-camp/noeticsearch/compare/v0.1.8...v0.1.9) (2026-11-30)
+
+
+### Bug Fixes
+
+* **seo:** add Google Search Console site verification meta tag ([#70](https://github.com/celluloid-camp/noeticsearch/issues/70)) ([1e89bef](https://github.com/celluloid-camp/noeticsearch/commit/1e89bef45299bf312ed47ae19ad16cba0f9b757c))
+
 ## [0.1.8](https://github.com/celluloid-camp/noeticsearch/compare/v0.1.7...v0.1.8) (2026-11-30)
 
 
