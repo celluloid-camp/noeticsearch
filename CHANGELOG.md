@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.8](https://github.com/celluloid-camp/noeticsearch/compare/v0.1.7...v0.1.8) (2026-11-30)
+
+
+### Bug Fixes
+
+* **about:** credit Quiztr.com as developer and keep referrer on about links ([#69](https://github.com/celluloid-camp/noeticsearch/issues/69)) ([97fe8d3](https://github.com/celluloid-camp/noeticsearch/commit/97fe8d3decbaeaea6d0293ca1ce12bc40b531953))
+* **infra:** run postgres as uid 70 to skip gosu hang on kernel 7.0.0-42 ([#65](https://github.com/celluloid-camp/noeticsearch/issues/65)) ([4a9376a](https://github.com/celluloid-camp/noeticsearch/commit/4a9376a536481e826374268d7ecdcf8a7f188a65))
+
 ## [0.1.7](https://github.com/celluloid-camp/noeticsearch/compare/v0.1.6...v0.1.7) (2026-09-18)
 
 
